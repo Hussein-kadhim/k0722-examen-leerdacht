@@ -1,0 +1,34 @@
+.visit-shop-section {
+  padding: 2rem 0 4rem;
+  color: white;
+}
+
+.shop-img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.shop-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.shop-info-block p {
+  color: #cccccc;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 768px) {
+  .shop-img {
+    height: 240px;
+  }
+
+  .shop-title {
+    font-size: 1.75rem;
+    margin-top: 1rem;
+  }
+}
