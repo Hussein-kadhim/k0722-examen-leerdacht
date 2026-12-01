@@ -1,0 +1,56 @@
+.animals-section {
+  padding: 2rem 0 3rem;
+}
+
+.animals-heading {
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.animals-subtitle {
+  color: #cccccc;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.animals-status {
+  color: #cccccc;
+}
+
+.animal-box {
+  background-color: #ffffff;
+  border-radius: 4px;
+  padding: 20px 24px;
+  height: 100%;
+}
+
+.animal-title {
+  color: #111111;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.animal-desc {
+  color: #555555;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.animal-meta {
+  color: #666666;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+.animal-meta:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .animals-heading {
+    font-size: 1.75rem;
+  }
+}

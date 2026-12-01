@@ -32,6 +32,9 @@ function Navbar() {
             <a href="#gifts" className="nav-item-link" onClick={() => setOpen(false)}>
               Gifts
             </a>
+            <a href="#animals" className="nav-item-link" onClick={() => setOpen(false)}>
+              Animals
+            </a>
             <a href="#location" className="nav-item-link location-link" onClick={() => setOpen(false)}>
               Location
             </a>
