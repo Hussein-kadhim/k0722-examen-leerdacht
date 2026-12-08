@@ -16,6 +16,10 @@
   margin-bottom: 1.5rem;
 }
 
+.shop-info-block {
+  font-style: normal;
+}
+
 .shop-info-block p {
   color: #cccccc;
   font-size: 1rem;

@@ -60,20 +60,34 @@ function AnimalsSection() {
   }, []);
 
   return (
-    <section className="animals-section" id="animals">
+    <section
+      className="animals-section"
+      id="animals"
+      aria-labelledby="animals-heading"
+    >
       <div className="container">
-        <h2 className="animals-heading">Garden Animals</h2>
+        <h2 id="animals-heading" className="animals-heading">
+          Garden Animals
+        </h2>
         <p className="animals-subtitle">
           Animals you might encounter in your garden
         </p>
 
-        {loading && <p className="animals-status">Dieren laden...</p>}
-        {error && <div className="alert alert-warning">{error}</div>}
+        {loading && (
+          <p className="animals-status" role="status" aria-live="polite">
+            Dieren laden...
+          </p>
+        )}
+        {error && (
+          <div className="alert alert-warning" role="alert">
+            {error}
+          </div>
+        )}
 
         <div className="row">
           {animals.map((animal) => (
             <div key={animal.name} className="col-12 col-md-6 col-lg-4 mb-4">
-              <div className="animal-box">
+              <article className="animal-box">
                 <h3 className="animal-title">{animal.name}</h3>
                 <p className="animal-desc">
                   {animal.characteristics?.slogan ||
@@ -90,7 +104,7 @@ function AnimalsSection() {
                     <strong>Habitat:</strong> {animal.characteristics.habitat}
                   </p>
                 )}
-              </div>
+              </article>
             </div>
           ))}
         </div>

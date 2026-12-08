@@ -10,10 +10,12 @@ function App() {
   return (
     <div className="app-container">
       <Navbar />
-      <Herosection />
-      <CategoriesSection />
-      <AnimalsSection />
-      <VisitShop />
+      <main id="main-content">
+        <Herosection />
+        <CategoriesSection />
+        <AnimalsSection />
+        <VisitShop />
+      </main>
       <Footer />
     </div>
   );
